@@ -62,3 +62,5 @@ func UpdateConfigProperties(_config: ConfigFile):
 
 ### Note about multiple config files
 While at the moment the `RegisterConfiguration` function can handle multiple configuration files being registered this is not yet implemented (but will be implemented in the future). As of now the first config file in the dictionary is what's shown in the configuration menu.
+
+[Up next: Handling Configuration Updates By The Player >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Handling-configuration-updates-by-the-player)
