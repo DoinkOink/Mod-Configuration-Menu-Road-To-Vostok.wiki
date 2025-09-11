@@ -14,3 +14,5 @@ _config.set_value("Bool", "testBool", {
 * "tooltip" - A short description of the value that will be displayed when hovering over the name in the configuration menu.
 * "default" - The default value that the player can revert back to in the configuration menu.
 * "value" - The current value that is set.
+
+[Update next: Keycode Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Keycode-Value-Type)
