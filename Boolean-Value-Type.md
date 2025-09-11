@@ -15,4 +15,4 @@ _config.set_value("Bool", "testBool", {
 * "default" - The default value that the player can revert back to in the configuration menu.
 * "value" - The current value that is set.
 
-[Update next: Keycode Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Keycode-Value-Type)
+[Up next: Keycode Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Keycode-Value-Type)
