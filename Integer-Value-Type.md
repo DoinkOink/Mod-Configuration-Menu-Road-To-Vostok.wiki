@@ -18,4 +18,4 @@ _config.set_value("Int", "testInt", {
 * "minRange" - The minimum value the player is able to set the value to in the configuration menu.
 * "maxRange" - The maximum value the player is able to set the value to in the configuration menu.
 
-[Update next: Float Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Float-Value-Type)
+[Up next: Float Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Float-Value-Type)
