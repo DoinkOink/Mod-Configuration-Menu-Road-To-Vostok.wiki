@@ -85,4 +85,4 @@ Because of this it is **VERY** important that the sections are written exactly a
 
 Let's go over the different types and how they should be set up.
 
-[Update next: Creating The Config File >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Creating-The-Config-File)
+[Update next: String Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/String-Value-Type)
