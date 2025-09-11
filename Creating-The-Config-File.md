@@ -1,4 +1,3 @@
-# Creating The Config File
 In the `_ready()` function
 1. Create variable and store the ConfigFile class in it: `var _config = ConfigFile.new()`
 2. Using `FileAccess` check to see if the config file exists: `if !FileAccess.file_exists(FILE_PATH + "/config.ini"):`
