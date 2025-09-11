@@ -1,4 +1,3 @@
-# Initial Mod Setup
 First create your script file that be used to create and manage your config files. In this example we will name it `ExampleModConfig.gd`
 * While you can do this in your `Main.gd` script I recommend creating a separate file to keep it clutter free
 * **Make sure to place `extends Node` at the top of the script**
