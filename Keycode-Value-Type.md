@@ -16,3 +16,5 @@ _config.set_value("Keycode", "testKeycode", {
 * "value" - The current value that is set.
 
 An important note about Keycode's is that MCM will handle both registering it to the `InputMap` and updating the `InputMap` with any new values that the player sets. So as the author you will only ever need to set the value in the initial config file creation and just call `Input.is_action_just_pressed()` with whatever you named the value.
+
+[Update next: Registering Your Mod With MCM >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Registering-Your-Mod-With-MCM)
