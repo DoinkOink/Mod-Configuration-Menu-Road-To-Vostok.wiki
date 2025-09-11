@@ -17,3 +17,5 @@ _config.set_value("Float", "testFloat", {
 * "value" - The current value that is set.
 * "minRange" - The minimum value the player is able to set the value to in the configuration menu.
 * "maxRange" - The maximum value the player is able to set the value to in the configuration menu.
+
+[Update next: Boolean Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Boolean-Value-Type)
