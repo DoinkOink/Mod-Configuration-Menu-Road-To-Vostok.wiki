@@ -176,13 +176,20 @@ _config.set_value("Float", "testFloat", {
 	"maxRange" = 50.5
 })
 ```
+* Section - "Float"
+* "name" - The friendly name of the value that will be displayed in the configuration menu.
+* "tooltip" - A short description of the value that will be displayed when hovering over the name in the configuration menu.
+* "default" - The default value that the player can revert back to in the configuration menu.
+* "value" - The current value that is set.
+* "minRange" - The minimum value the player is able to set the value to in the configuration menu.
+* "maxRange" - The maximum value the player is able to set the value to in the configuration menu.
 
 ## Bool
 <img width="628" height="50" alt="mcm_bool" src="https://github.com/user-attachments/assets/2f65e7a7-3639-4348-9733-26e7e4ec034a" />
 
 ```gdscript
-_config.set_value("Bool", "testBool1", {
-	"name" = "Test Bool 1",
+_config.set_value("Bool", "testBool", {
+	"name" = "Test Bool",
 	"tooltip" = "The first test bool",
 	"default" = false,
 	"value" = false
@@ -213,6 +220,8 @@ _config.set_value("Keycode", "testKeycode", {
 * "value" - The current value that is set.
 
 An important note about Keycode's is that MCM will handle both registering it to the `InputMap` and updating the `InputMap` with any new values that the player sets. So as the author you will only ever need to set the value in the initial config file creation and just call `Input.is_action_just_pressed()` with whatever you named the value.
+
+# Registering Your Mod With MCM
 
 # MCM_Helper File
 [`MCM_Helper.gd`](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/blob/main/Scripts/Doink%20Oink/MCM_Helpers.gd) is the main file you as a mod author will be using to register your config file with MCM. It holds a handful of helper functions that's used within the mod itself but only 1 that you need to worry about.
