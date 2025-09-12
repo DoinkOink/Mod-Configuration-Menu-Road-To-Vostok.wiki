@@ -8,3 +8,5 @@
 * [Registering Your Mod With MCM](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Registering-Your-Mod-With-MCM)
 * [Handling Configuration Updates By The Player](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Handling-configuration-updates-by-the-player)
 * [Wrapping Up](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Wrapping-Up)
+* Extras
+    * [MCM Not Installed Warning](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Extra:-MCM-Not-Installed-Warning)
