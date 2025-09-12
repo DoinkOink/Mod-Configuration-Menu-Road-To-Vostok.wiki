@@ -1,4 +1,4 @@
-### Required
+**Required**
 * [Initial Mod Setup](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Initial-Mod-Setup)
 * [Creating The Config File](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Creating-The-Config-File)
     * [String Value Type](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/String-Value-Type)
@@ -9,5 +9,6 @@
 * [Registering Your Mod With MCM](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Registering-Your-Mod-With-MCM)
 * [Handling Configuration Updates By The Player](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Handling-configuration-updates-by-the-player)
 * [Wrapping Up](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Wrapping-Up)
-### Extras
+
+**Extras**
 * [MCM Not Installed Warning](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Extra:-MCM-Not-Installed-Warning)
