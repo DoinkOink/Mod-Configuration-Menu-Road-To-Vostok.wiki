@@ -1,4 +1,3 @@
-### Required
 * [Initial Mod Setup](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Initial-Mod-Setup)
 * [Creating The Config File](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Creating-The-Config-File)
     * [String Value Type](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/String-Value-Type)
