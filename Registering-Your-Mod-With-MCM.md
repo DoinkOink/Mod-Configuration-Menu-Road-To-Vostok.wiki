@@ -1,6 +1,6 @@
 Now with the config file created you will need to register your mod with MCM so players can edit the values in the configuration menu. To do this you will need to use the `preload()` function to load the [`MCM_Helper.gd`](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/blob/main/Scripts/Doink%20Oink/MCM_Helpers.gd) script.
 
-This script is is the main file you as a mod author will be using to register your config file with MCM. It holds a handful of helper functions that's used within the mod itself but only 2 that you need to worry about: `RegisterConfigruation` and `CheckConfigurationHasUpdated` let's first go over the former.
+This script is is the main file you as a mod author will be using to register your config file with MCM. It holds a handful of helper functions that's used within the mod itself but only 2 that you need to worry about: `RegisterConfigruation` and `CheckConfigurationHasUpdated`. Let's first go over the former.
 
 ## ReigsterConfiguration()
 This function handles everything needed to register your mods config file(s) with MCM while also setting up any Keycode inputs you have created. Lets go over the needed parameters what what they will be used for.
