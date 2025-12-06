@@ -62,54 +62,6 @@ func _ready():
 
 ```
 
-# Setting the order values show up in game
-By default MCM will sort all your values alphabetically based on the set `name`. So for this example it will currently display the values in this order:
-```
-> Test Bool
-> Test Float
-> Test Int
-> Test Keycode
-> Test String
-```
-
-However, if you wish to set the order they're sorted yourself all you need to do is add `menu_pos` when creating the config value. If `menu_pos` isn't set for a value it will place it under all values that has `menu_pos` and then alphabetically with everything else that doesn't have `menu_pos`.
-
-For example if we wish to make sure `Test Keycode` is always shown at the top of the menu and `Test Float` below it we would change them to:
-```
-...
-
-_config.set_value("Float", "testFloat", {
-	"name" = "Test Float",
-	"tooltip" = "A test float",
-	"default" = 10.3,
-	"value" = 10.3,
-	"minRange" = 0,
-	"maxRange" = 50.5,
-	"menu_pos" = 2
-})
-
-...
-
-_config.set_value("Keycode", "testKeycode", {
-	"name" = "Test Keycode",
-	"tooltip" = "A test keycode",
-	"default" = KEY_ALT,
-	"value" = KEY_ALT,
-	"menu_pos" = 1
-})
-
-...
-```
-
-Now in the menu it will show up as:
-```
-> Test Keycode
-> Test Float
-> Test Bool
-> Test Int
-> Test String
-```
-
 # The available config values
 MCM Supports 5 different types of values 
 * String
