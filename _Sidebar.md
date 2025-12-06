@@ -12,3 +12,4 @@
 
 ### Extras
 * [MCM Not Installed Warning](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Extra:-MCM-Not-Installed-Warning)
+* [Custom Config Property Sorting](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Custom-Config-Property-Sorting)
