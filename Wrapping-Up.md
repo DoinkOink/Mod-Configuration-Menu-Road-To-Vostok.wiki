@@ -73,8 +73,8 @@ func _ready():
 		}
 	)
 
-func UpdateConfigProperties(_config: ConfigFile):
-	print(_config.get_value("String", "testString"))
+func UpdateConfigProperties(config: ConfigFile):
+	print(config.get_value("String", "testString"))
 ```
 
 [Up Next: MCM Not Installed Warning >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Extra:-MCM-Not-Installed-Warning)
