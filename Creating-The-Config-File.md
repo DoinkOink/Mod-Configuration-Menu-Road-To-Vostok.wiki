@@ -54,7 +54,7 @@ func _ready():
 		"value" = KEY_ALT
 	})
 
-	config.set_value("Color", "testColor", {
+	_config.set_value("Color", "testColor", {
 		"name" = "Test Color",
 		"tooltip" = "A test color",
 		"default" = Color.WHITE,
