@@ -12,7 +12,7 @@ func RegisterConfiguration(modId: String, modFriendlyName: String, modFilePath: 
 * `modId: String` - Your mods unique identifier that we have stored in a constant variable previously.
 * `modFriendlyName: String` - This is the name that will be displayed on the configuration menu that the player will select when editing settings.
 * `modFilePath: String` - The path you've saved your config files in the `user://` data folder.
-* `modDescription: String` - A short description for your mod that will be shown when hovering over the `_modFriendlyName` button in the configuration menu.
+* `modDescription: String` - A short description for your mod that will be shown when hovering over the `modFriendlyName` button in the configuration menu.
 * `fileOnSaveCallbacks: Dictionary` - A dictionary where the key is your config files name and the value is a callable function that will be called when any changes in the configuration menu have been saved.
     * We will go over how to handle updating your values later.
 
