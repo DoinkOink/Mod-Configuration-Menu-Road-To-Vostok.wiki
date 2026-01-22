@@ -56,8 +56,8 @@ func _ready():
         }
     )
 
-func UpdateConfigProperties(_config: ConfigFile):
-	print(_config.get_value("String", "testString"))
+func UpdateConfigProperties(config: ConfigFile):
+	print(config.get_value("String", "testString"))
 ```
 
 ### Note about multiple config files
