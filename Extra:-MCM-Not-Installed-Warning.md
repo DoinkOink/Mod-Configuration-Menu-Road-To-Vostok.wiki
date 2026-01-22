@@ -14,14 +14,14 @@ We'll have to make a few changes to the file you're registering your mod from. I
 
 First you will want to replace the `MCMHelpers = preload()` with `MCMHelpers = load()` this way we can try loading the file without getting an error that crashes the game.
 
-Underneath that we will add a new variable `MCMNotInstalledUI` and use `preload` to load the pop-up window.
+Underneath that we will add a new variable `MCMNotInstalledUI` and use `preload` to load the pop-up window. The path you will place will need to be whatever path you've placed the `mcm_not_installed.tscn` file in. For this example it was placed in the `UI` folder within the mods root folder `ModConfigurationMenu`.
 
 `ExampleModConfig.gd`
 ```gdscript
 extends Node
 
 var McmHelpers = load("res://ModConfigurationMenu/Scripts/Doink Oink/MCM_Helpers.tres")
-var MCMNotInstalledUI = preload("res://ExampleMod/UI/mcm_not_installed.tscn")
+var MCMNotInstalledUI = preload("res://ModConfigurationMenu/UI/mcm_not_installed.tscn")
 
 const FILE_PATH = "user://MCM/ExampleMod"
 const MOD_ID = "ExampleMod"
