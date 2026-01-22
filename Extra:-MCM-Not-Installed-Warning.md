@@ -23,8 +23,6 @@ extends Node
 var McmHelpers = load("res://ModConfigurationMenu/Scripts/Doink Oink/MCM_Helpers.tres")
 var MCMNotInstalledUI = preload("res://ExampleMod/UI/mcm_not_installed.tscn")
 
-var config = ConfigFile.new()
-
 const FILE_PATH = "user://MCM/ExampleMod"
 const MOD_ID = "ExampleMod"
 
