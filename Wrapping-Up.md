@@ -50,6 +50,13 @@ func _ready():
 			"default" = KEY_ALT,
 			"value" = KEY_ALT
 		})
+
+		_config.set_value("Color", "testColor", {
+			"name" = "Test Color",
+			"tooltip" = "A test color",
+			"default" = Color.WHITE,
+			"value" = Color.WHITE
+		})
 		
 		DirAccess.open("user://").make_dir(FILE_PATH)
 		_config.save(FILE_PATH + "/config.ini")
