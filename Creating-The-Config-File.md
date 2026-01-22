@@ -53,6 +53,13 @@ func _ready():
 		"default" = KEY_ALT,
 		"value" = KEY_ALT
 	})
+
+	config.set_value("Color", "testColor", {
+		"name" = "Test Color",
+		"tooltip" = "A test color",
+		"default" = Color.WHITE,
+		"value" = Color.WHITE
+	})
 		
 	if !FileAccess.file_exists(FILE_PATH + "/config.ini"):
 		DirAccess.open("user://").make_dir(FILE_PATH)
@@ -64,11 +71,12 @@ func _ready():
 
 # The available config values
 MCM Supports 5 different types of values 
-* String
-* Integer
-* Float
-* Boolean
-* Keycodes
+* [String](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/String-Value-Type)
+* [Int](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Integer-Value-Type)
+* [Float](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Float-Value-Type)
+* [Bool](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Boolean-Value-Type)
+* [Keycode](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Keycode-Value-Type)
+* [Color](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Color-Picker-Value-Type)
 
 **Array's of these types are not currently supported.**
 
@@ -76,12 +84,13 @@ Instead of just storing a value in a normal variable we create a Dictionary type
 
 The way MCM determines what type a value is is based on the **Section** that is passed in `_config.set_value` [Take a look at the documentation to see what sections are](https://docs.godotengine.org/en/4.4/classes/class_configfile.html#class-configfile-method-set-value)
 
-Because of this it is **VERY** important that the sections are written exactly as I have them in the examples. If they aren't then they will not be displayed in the MCM menu.
+Because of this it is **VERY** important that the sections are written exactly as I have them in the examples (Capital letters and all). If they aren't then they will not be displayed in the MCM menu.
 * String
 * Int
 * Float
 * Bool
 * Keycode
+* Color
 
 Let's go over the different types and how they should be set up.
 
