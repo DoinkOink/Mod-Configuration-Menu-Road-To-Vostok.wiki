@@ -1,6 +1,6 @@
 ```gdscript
-func UpdateConfigProperties(_config: ConfigFile):
-	print(_config.get_value("String", "testString"))
+func UpdateConfigProperties(config: ConfigFile):
+	print(config.get_value("String", "testString"))
 ```
 Whenever a player updates the configuration file from MCM the associated callback function passed to `RegisterConfigruation` will be called with the `ConfigFile` passed as a parameter. With the exception of `Keycode` type values you as the author must handle updating the properties your mod uses in conjunction with the config file. I would highly suggest looking to see how Road to Vostok uses the `Gamedata.gd` and `Gamedata.tres`, or even this mod with the `MCM_Helper.gd` and `MCM_Helper.tres`, scripts to store and access global variables across your other scripts.
 
