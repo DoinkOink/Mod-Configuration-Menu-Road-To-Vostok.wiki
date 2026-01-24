@@ -17,4 +17,4 @@ _config.set_value("Color", "testColor", {
 
 When the player clicks on the currently displayed color a color picking UI will be displayed on screen.
 
-[Up next: Registering Your Mod With MCM >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Registering-Your-Mod-With-MCM)
+[Up next: Dropdown Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Dropdown-Value-Type)
