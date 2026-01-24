@@ -60,6 +60,18 @@ func _ready():
 		"default" = Color.WHITE,
 		"value" = Color.WHITE
 	})
+
+	_config.set_value("Dropdown", "testDropdown", {
+		"name" = "Test Dropdown",
+		"tooltip" = "A test dropdown",
+		"default" = 1,
+		"value" = 1,
+		"options" = [
+			"Option 1",
+			"Option 2",
+			"Option 3"
+		]
+	})
 		
 	if !FileAccess.file_exists(FILE_PATH + "/config.ini"):
 		DirAccess.open("user://").make_dir(FILE_PATH)
@@ -77,10 +89,11 @@ MCM Supports 5 different types of values
 * [Bool](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Boolean-Value-Type)
 * [Keycode](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Keycode-Value-Type)
 * [Color](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Color-Picker-Value-Type)
+* [Dropdown](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Dropdown-Value-Type)
 
 **Array's of these types are not currently supported.**
 
-Instead of just storing a value in a normal variable we create a Dictionary type of structure for every value. This allows MCM to store control variables that is used in the GUI aspect of the mod and allows the author to set default values to be reset if the player wishes.
+Instead of just storing a value in a normal variable we create a Dictionary for every value. This allows MCM to store control variables that is used in the GUI aspect of the mod and allows the author to set default values to be reset if the player wishes.
 
 The way MCM determines what type a value is is based on the **Section** that is passed in `_config.set_value` [Take a look at the documentation to see what sections are](https://docs.godotengine.org/en/4.4/classes/class_configfile.html#class-configfile-method-set-value)
 
@@ -91,6 +104,7 @@ Because of this it is **VERY** important that the sections are written exactly a
 * Bool
 * Keycode
 * Color
+* Dropdown
 
 Let's go over the different types and how they should be set up.
 
