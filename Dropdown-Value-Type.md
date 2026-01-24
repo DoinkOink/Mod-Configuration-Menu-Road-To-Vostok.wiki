@@ -20,4 +20,6 @@ _config.set_value("Dropdown", "testDropdown", {
 * "value" - The current dropdown selection as an Int
 * "options" - A list of Strings that will be displayed for the player to select from the dropdown.
 
+Note: default and value **must** be set as an Int
+
 [Up next: Registering Your Mod With MCM >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Registering-Your-Mod-With-MCM)
