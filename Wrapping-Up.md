@@ -57,6 +57,18 @@ func _ready():
 			"default" = Color.WHITE,
 			"value" = Color.WHITE
 		})
+
+		_config.set_value("Dropdown", "testDropdown", {
+			"name" = "Test Dropdown",
+			"tooltip" = "A test dropdown",
+			"default" = 1,
+			"value" = 1,
+			"options" = [
+				"Option 1",
+				"Option 2",
+				"Option 3"
+			]
+		})
 		
 		DirAccess.open("user://").make_dir(FILE_PATH)
 		_config.save(FILE_PATH + "/config.ini")
