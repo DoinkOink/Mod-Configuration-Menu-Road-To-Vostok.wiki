@@ -11,70 +11,78 @@ const FILE_PATH = "user://MCM/ExampleMod"
 
 func _ready():
 	var _config = ConfigFile.new()
+	_config.set_value("Int", "testInt", {
+		"name" = "Test Int",
+		"tooltip" = "A test int",
+		"default" = 5,
+		"value" = 5,
+		"minRange" = 0,
+		"maxRange" = 20
+	})
+	
+	_config.set_value("Bool", "testBool1", {
+		"name" = "Test Bool 1",
+		"tooltip" = "The first test bool",
+		"default" = false,
+		"value" = false
+	})
+	
+	_config.set_value("Bool", "testBool2", {
+		"name" = "Test Bool 2",
+		"tooltip" = "The first test bool",
+		"default" = true,
+		"value" = true
+	})
+	
+	_config.set_value("Float", "testFloat", {
+		"name" = "Test Float",
+		"tooltip" = "A test float",
+		"default" = 10.3,
+		"value" = 10.3,
+		"minRange" = 0,
+		"maxRange" = 50.5
+	})
+	
+	_config.set_value("Keycode", "testKeycode", {
+		"name" = "Test Keycode",
+		"tooltip" = "A test keycode",
+		"default" = KEY_ALT,
+		"value" = KEY_ALT
+	})
+	
+	_config.set_value("String", "testString", {
+		"name" = "Test String",
+		"tooltip" = "A test string",
+		"default" = "Hello World",
+		"value" = "Hello World"
+	})
+	
+	_config.set_value("Color", "testColor", {
+		"name" = "Test Color",
+		"tooltip" = "A test color",
+		"default" = Color.WHITE,
+		"value" = Color.WHITE
+	})
+	
+	_config.set_value("Dropdown", "testDropdown", {
+		"name" = "Test Dropdown",
+		"tooltip" = "A test dropdown",
+		"default" = 1,
+		"value" = 1,
+		"options" = [
+			"Option 1",
+			"Option 2",
+			"Option 3"
+		]
+	})
+		
 	if !FileAccess.file_exists(FILE_PATH + "/config.ini"):
-		_config.set_value("String", "testString", {
-			"name" = "Test String",
-			"tooltip" = "A test string",
-			"default" = "Hello World",
-			"value" = "Hello World"
-		})
-
-		_config.set_value("Int", "testInt", {
-			"name" = "Test Int",
-			"tooltip" = "A test int",
-			"default" = 5,
-			"value" = 5,
-			"minRange" = 0,
-			"maxRange" = 20
-		})
-
-		_config.set_value("Float", "testFloat", {
-			"name" = "Test Float",
-			"tooltip" = "A test float",
-			"default" = 10.3,
-			"value" = 10.3,
-			"minRange" = 0,
-			"maxRange" = 50.5
-		})
-		
-		_config.set_value("Bool", "testBool", {
-			"name" = "Test Bool",
-			"tooltip" = "A test bool",
-			"default" = false,
-			"value" = false
-		})
-		
-		_config.set_value("Keycode", "testKeycode", {
-			"name" = "Test Keycode",
-			"tooltip" = "A test keycode",
-			"default" = KEY_ALT,
-			"value" = KEY_ALT
-		})
-
-		_config.set_value("Color", "testColor", {
-			"name" = "Test Color",
-			"tooltip" = "A test color",
-			"default" = Color.WHITE,
-			"value" = Color.WHITE
-		})
-
-		_config.set_value("Dropdown", "testDropdown", {
-			"name" = "Test Dropdown",
-			"tooltip" = "A test dropdown",
-			"default" = 1,
-			"value" = 1,
-			"options" = [
-				"Option 1",
-				"Option 2",
-				"Option 3"
-			]
-		})
-		
 		DirAccess.open("user://").make_dir(FILE_PATH)
 		_config.save(FILE_PATH + "/config.ini")
 	else:
+		McmHelpers.CheckConfigurationHasUpdated(MOD_ID, _config, FILE_PATH + "/config.ini")
 		_config.load(FILE_PATH + "/config.ini")
-		
+	
 	McmHelpers.RegisterConfiguration(
 		MOD_ID,
 		"Example Mod",
