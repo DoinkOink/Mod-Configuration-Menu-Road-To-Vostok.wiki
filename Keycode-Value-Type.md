@@ -25,6 +25,14 @@ _config.set_value("Keycode", "testKeycode", {
 		* "Key" - Any key on the keyboard
 		* "Mouse" - Any button on the mouse
 
-An important note about Keycode's is that MCM will handle both registering it to the `InputMap` and updating the `InputMap` with any new values that the player sets. So as the author you will only ever need to set the value in the initial config file creation and just call `Input.is_action_just_pressed()` with whatever you named the value.
+An important note about Keycode's is that MCM will handle both registering it to the `InputMap` and updating the `InputMap` with any new values that the player sets. So as the author you will only ever need to set the value in the initial config file creation and just call `Input.is_action_just_pressed()` with whatever you named the value. Here is an example on how to correctly check for input:
+
+```gdscript
+func _input(event):
+    if (Input.is_action_pressed("testKeycode")):
+        print("Test Keycode Pressed")
+```
+
+To see all Input methods you can use [check out this docs page about it](https://docs.godotengine.org/en/stable/classes/class_input.html) and look at any methods that have the word `action` in it.
 
 [Up next: Color Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Color-Picker-Value-Type)
