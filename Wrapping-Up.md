@@ -97,6 +97,10 @@ func _ready():
 
 func UpdateConfigProperties(config: ConfigFile):
 	print(config.get_value("String", "testString"))
+    
+func _input(event):
+    if (Input.is_action_pressed("testKeycode")):
+        print("Test Keycode Pressed")
 ```
 
 [Up Next: MCM Not Installed Warning >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Extra:-MCM-Not-Installed-Warning)
