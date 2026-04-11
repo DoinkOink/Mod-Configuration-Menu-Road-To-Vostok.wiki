@@ -5,7 +5,9 @@ _config.set_value("Keycode", "testKeycode", {
 	"name" = "Test Keycode",
 	"tooltip" = "A test keycode",
 	"default" = KEY_ALT,
-	"value" = KEY_ALT
+	"default_type" = "Key",
+	"value" = KEY_ALT,
+	"type" = "Key"
 })
 ```
 * Section - "Keycode"
@@ -13,7 +15,15 @@ _config.set_value("Keycode", "testKeycode", {
 * "name" - The friendly name of the value that will be displayed in the configuration menu.
 * "tooltip" - A short description of the value that will be displayed when hovering over the name in the configuration menu.
 * "default" - The default value that the player can revert back to in the configuration menu.
+* "default_type" - The input type the default key is set to.
+	* This must be one of two values
+		* "Key" - Any key on the keyboard
+		* "Mouse" - Any button on the mouse
 * "value" - The current value that is set.
+* "type" - The input type of the current value that is set.
+	* This must be one of two values
+		* "Key" - Any key on the keyboard
+		* "Mouse" - Any button on the mouse
 
 An important note about Keycode's is that MCM will handle both registering it to the `InputMap` and updating the `InputMap` with any new values that the player sets. So as the author you will only ever need to set the value in the initial config file creation and just call `Input.is_action_just_pressed()` with whatever you named the value.
 
