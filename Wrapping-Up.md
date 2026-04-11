@@ -47,7 +47,9 @@ func _ready():
 		"name" = "Test Keycode",
 		"tooltip" = "A test keycode",
 		"default" = KEY_ALT,
-		"value" = KEY_ALT
+		"default_type" = "Key",
+		"value" = KEY_ALT,
+		"type" = "Key"
 	})
 	
 	_config.set_value("String", "testString", {
