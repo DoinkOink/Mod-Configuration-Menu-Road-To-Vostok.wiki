@@ -8,10 +8,21 @@ _config.set_value("String", "testString", {
 	"value" = "Hello World"
 })
 ```
-* Section - "String"
-* "name" - The friendly name of the value that will be displayed in the configuration menu.
-* "tooltip" - A short description of the value that will be displayed when hovering over the name in the configuration menu.
-* "default" - The default value that the player can revert back to in the configuration menu.
-* "value" - The current value that is set.
+# Setup
+## Properties
+### Section Name: `String`
+### Required
+| Name | Value Type | Description |
+|---|---|---|
+| `name` | `String` | The friendly name of the value that will be displayed in the configuration menu. |
+| `toolitp` | `String` | A short description of the value that will be displayed when hovering over the name in the configuration menu. |
+| `default` | `String` | The default value that the player can revert back to in the configuration menu. |
+| `value` | `String` | The current value that is set. |
+
+### Optional
+| Name | Value Type | Description |
+|---|---|---|
+| `category` | `String` | The categories name to place the value in. [Learn more about this property here.](Custom-Config-Property-Sorting) |
+| `menu_pos` | `Int` | Overrides the default alhpabetical sorting and places it in the given position in relation to other values with a `menu_pos` property. [Learn more about this property here.](Custom-Config-Property-Sorting) |
 
 [Up next: Integer Value Type >](https://github.com/DoinkOink/Mod-Configuration-Menu-Road-To-Vostok/wiki/Integer-Value-Type)
