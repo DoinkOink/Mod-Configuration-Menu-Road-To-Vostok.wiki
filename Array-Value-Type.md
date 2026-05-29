@@ -4,7 +4,7 @@
 _config.set_value("Array", "testStringArray", {
 	"name": "Test Array",
 	"tooltip": "A test array",
-	"arrayType": "String",
+	"valueType": "String",
 	"default": ["Hello World!"],
 	"value": ["Hello World!"],
 	"defaultItemValue": "",
@@ -20,7 +20,7 @@ _config.set_value("Array", "testStringArray", {
 | `name` | `String` | The friendly name of the value that will be displayed in the configuration menu. |
 | `toolitp` | `String` | A short description of the value that will be displayed when hovering over the name in the configuration menu. |
 | `default` | `Array` | The default value that the player can revert back to in the configuration menu. |
-| `arrayType` | `String` | This sets the type of inputs to be displayed to the player when adding items to the array. See below in Additional Information for the available array types. |
+| `valueType` | `String` | This sets the type of inputs to be displayed to the player when adding items to the array. See below in Additional Information for the available array types. |
 | `defaultItemValue` | Based on Array type | The default value assigned when the player creates a new item in the array. |
 
 ### Optional
@@ -43,6 +43,6 @@ Currently not all MCM Value Types are supported to be used as an Array input typ
 * [Vector3](Vector3-Value-Type)
 
 ### Additional Optional Properties
-Along with the listed optional properties on this page any of the other optional properties in the given `arrayType` can be added to the Array's properties and will be applied to each added array item.
+Along with the listed optional properties on this page any of the other optional properties in the given `valueType` can be added to the Array's properties and will be applied to each added array item.
 
-[Up next: Registering Your Mod With MCM >](Registering-Your-Mod-With-MCM)
+[Up next: Dictionary Value Type >](Dictionary-Value-Type)
